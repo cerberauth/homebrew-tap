@@ -4,21 +4,21 @@ cask "stubidp" do
 
   on_macos do
     on_arm do
-      sha256 "563ab3dab53c800d84efd15de6aae049b73e0932714721eb99571c75466e03ee"
+      sha256 "abc6f81625f942f666ed366e37b30520983e82bc69f4569e43ecbc9be13cd21b"
       url "https://github.com/cerberauth/stubidp/releases/download/v#{version}/stubidp_Darwin_arm64.tar.gz"
     end
     on_intel do
-      sha256 "f07fc020766f22670d850ffdf8c51c3256b6d4d9ccba208fb4d2df816879f6a3"
+      sha256 "d16629b58103139f4238b296db57cce7a753b027e054b9187ba8887c3efdc854"
       url "https://github.com/cerberauth/stubidp/releases/download/v#{version}/stubidp_Darwin_x86_64.tar.gz"
     end
   end
   on_linux do
     on_arm do
-      sha256 "f350cc7b3d02a0e935b502f2e696273229455527a5473f533eb082128ac38a3b"
+      sha256 "ba74c4747346e37bb5600672e758b38285ca440e9b6aeb401cc3b6fbd93cd61b"
       url "https://github.com/cerberauth/stubidp/releases/download/v#{version}/stubidp_Linux_arm64.tar.gz"
     end
     on_intel do
-      sha256 "f2b6d59ae113f2123458c1b8ed4916d5ccb49fedbf7d3c83769545f4c14fe490"
+      sha256 "3ff8aae02db350ed316cb7323d8c68056f2845848668efa80f356bd29853b432"
       url "https://github.com/cerberauth/stubidp/releases/download/v#{version}/stubidp_Linux_x86_64.tar.gz"
     end
   end
