@@ -3,16 +3,16 @@ cask "proxyaudit" do
   version "0.5.0"
 
   on_macos do
-    sha256 "cb4ed96fc0bcbbe05ce3cfea18cd205f2dcce529c798ed29dc19a37f6dbb1845"
+    sha256 "ccda14cfe635d92a4543263fa023d2119e4ecd27b8d4575de35a6da928bfb176"
     url "https://github.com/cerberauth/proxyaudit/releases/download/v#{version}/proxyaudit_Darwin_all.tar.gz"
   end
   on_linux do
     on_arm do
-      sha256 "36e76680840b30a955324212173856a34ba9b8e3a20693aab805d1ff8ef2649c"
+      sha256 "bad6f37b054005944268a894477a6e449fdb91900619eafe257ecdec9bab2664"
       url "https://github.com/cerberauth/proxyaudit/releases/download/v#{version}/proxyaudit_Linux_arm64.tar.gz"
     end
     on_intel do
-      sha256 "99599a68c653ffcad832108b349cb2827bdd4e43a3ce349229f68940afb756e4"
+      sha256 "4daa31f1c3a5f2c88c9e1dd119ed0bd9f495e60327dceb79ec6f6b14dc12df38"
       url "https://github.com/cerberauth/proxyaudit/releases/download/v#{version}/proxyaudit_Linux_x86_64.tar.gz"
     end
   end
